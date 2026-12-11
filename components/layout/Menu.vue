@@ -204,7 +204,8 @@ const primaryMenuItems = computed(() => [
 const secondaryMenuItems = computed(() => [
     { name: t('common.transportation'), route: '/transportation', activeKey: 'transportation' },
     { name: t('common.accommodation'), route: '/accommodation', activeKey: 'accommodation' },
-    { name: t('common.sponsorList'), route: '/sponsor-list', activeKey: 'sponsorList' }
+    { name: t('common.sponsorList'), route: '/sponsor-list', activeKey: 'sponsorList' },
+    { name: t('common.gallery'), route: '/gallery', activeKey: 'gallery' }
 ])
 
 const openedMenu = ref('')
