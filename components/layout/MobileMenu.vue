@@ -80,6 +80,7 @@ const menu = reactive<any>([
     { title: t('common.transportation'), path: '/transportation', isActive: false, isShow: true },
     { title: t('common.accommodation'), path: '/accommodation', isActive: false, isShow: true },
     { title: t('common.sponsorList'), path: '/sponsor-list', isActive: false, isShow: true },
+    { title: t('common.gallery'), path: '/gallery', isActive: false, isShow: true },
 ])
 
 
