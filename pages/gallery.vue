@@ -10,6 +10,10 @@
                 :initial-index="index" fit="cover" class="gallery-image" loading="lazy" :preview-teleported="true" />
         </div>
 
+        <a class="view-more-btn" :href="moreGalleryUrl" target="_blank" rel="noopener noreferrer">
+            {{ t('common.viewMore') }}
+        </a>
+
 
     </div>
 </template>
@@ -30,6 +34,9 @@ const route = useRoute();
 // const year = route.params.year as string;
 const imageLength = 36;
 const imageUrl = ref(`/img/WEBP`);
+
+// 完整活動照片 (Google Drive)
+const moreGalleryUrl = 'https://drive.google.com/drive/folders/1V7oEC4pXyTGtdP6zH_HJgzczooM5Ouid';
 
 // 1. 引入 Nuxt Image 的優化工具方法
 const img = useImage();
@@ -90,6 +97,24 @@ const largeImageUrls = computed(() => {
                 border-radius: 8px;
                 transform: scale(1.05);
             }
+        }
+    }
+
+    .view-more-btn {
+        display: inline-block;
+        margin: 0 0 4rem 0;
+        padding: 0.75rem 2.5rem;
+        border: 2px solid $main-color;
+        border-radius: 999px;
+        color: $main-color;
+        font-size: 1.1rem;
+        font-weight: bold;
+        text-decoration: none;
+        transition: background-color 0.3s ease, color 0.3s ease;
+
+        &:hover {
+            background-color: $main-color;
+            color: #fff;
         }
     }
 
