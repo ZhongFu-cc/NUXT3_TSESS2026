@@ -41,14 +41,14 @@
                                         <ElIconCircleCheckFilled />
                                     </el-icon>
                                 </span>
-                                <button v-if="showReceipt" type="button" class="receipt-btn" :disabled="downloadingId !== ''"
+                                <!-- <button v-if="showReceipt" type="button" class="receipt-btn" :disabled="downloadingId !== ''"
                                     @click="downloadReceipt(item.ordersId)">
                                     <el-icon>
                                         <ElIconDownload />
                                     </el-icon>
                                     <span>{{ downloadingId === item.ordersId ? t('common.downloadingReceipt') :
                                         t('common.downloadReceipt') }}</span>
-                                </button>
+                                </button> -->
                             </td>
                         </tr>
                     </tbody>
